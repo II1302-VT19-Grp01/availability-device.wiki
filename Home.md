@@ -1,6 +1,6 @@
 # Welcome to Group 1's wiki home page!
 - **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget ..) (_Projektledare_), se länk
-- **Vision** (_Kundansvarig_), se länk
+- **Vision** (_Kundansvarig_), [se länk](https://github.com/II1302-VT19-Grp01/refactored-doodle/wiki/Vision)
 - **Krav** (_Kundansvarig_), se länk
 - **Arkitektur** (_Arkitekt_), se länk
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), se länk
