@@ -1,5 +1,5 @@
 # Welcome to Group 1's wiki home page!
-- **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördeling, budget ..) (_Projektledare_), se länk
+- **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning, budget ..) (_Projektledare_), se länk
 - **Vision** (_Kundansvarig_), se länk
 - **Krav** (_Kundansvarig_), se länk
 - **Arkitektur** (_Arkitekt_), se länk
